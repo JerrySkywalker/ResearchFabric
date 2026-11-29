@@ -18,6 +18,8 @@
 
 > Research state should outlive a chat, an agent, a provider, a workstation, and the assumptions of a single session.
 
+[Choose a template and get started](#start-with-a-repository). The [Core Pair v1.1.0](compatibility/release-set.example.yaml) covers knowledge and executable research. The independent [Research Publication Template v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) is optional for preparing papers and a thesis.
+
 ## Why ResearchFabric?
 
 AI-assisted science needs a durable place for questions, evidence, knowledge, terminology, and explicit decisions. Conversation can help produce that state, but conversation is not the state itself. ResearchFabric is an opinionated, minimal-infrastructure approach to AI4S and agent-native research: Markdown and structured metadata, Git review, direct native tools, explicit evidence, and visible authority boundaries.
@@ -102,6 +104,8 @@ Start with the public [odd-sum Blueprint](https://github.com/JerrySkywalker/rese
 ## Maturity
 
 The stable Research Template Pair is `v1.1.0`. The [Vault release](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) adds mathematical notes and exact proof references. The [Design Lab release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) adds an optional Lean/Mathlib profile with a synthetic proof, statement lock and axiom audit. Ordinary Lab and Vault work still uses the existing Git and Markdown workflow. Human review governs evidence and scientific decisions. The optional [Research Publication Template v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) is versioned independently.
+
+Maintenance is driven by observed defects, compatibility requirements, and documented user needs. Use the release links for the qualified snapshots.
 
 ## Documentation
 
