@@ -35,6 +35,8 @@ flowchart LR
   E -->|reviewed reusable knowledge| V
   V -->|context and methods| L
   H[Human scientific authority] --> L
+  E -->|reviewed evidence references| R[Optional Research Publication Template<br/>independent publication collection]
+  H -->|author, rights, disclosure decisions| R
   A[Replaceable agents and tools] --> V
   A --> L
 ```
@@ -48,13 +50,13 @@ Knowledge and evidence are connected, not interchangeable. The Vault captures re
 | RVT — Research Vault Template | Obsidian-compatible, cross-project semantic knowledge and promotion workflows. | [research-vault-template](https://github.com/JerrySkywalker/research-vault-template) |
 | RDLT — Research Design Lab Template | Executable project research state: hypotheses, experiments, evidence, and decisions. | [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) |
 
-ResearchFabric is the public front door, not a third component. The components compose through explicit handoffs and compatible versions—not source copying, submodules, or a runtime parent.
+ResearchFabric provides public documentation and navigation. The two core templates release together and exchange references through explicit handoffs. They remain independent repositories.
 
 ## Optional publication template
 
 The Research Publication Template (RPT) provides an independent repository for a collection of papers and a thesis. Publications have their own versions, claims, and dependencies. The stable template supports mathematical LaTeX, optional pinned Lean/Mathlib and bounded computation, and selective local archives for authored synthetic examples. The Vault continues to own shared knowledge and the Design Lab continues to own project research and evidence.
 
-Use the release ZIP and checksum to initialize a clean collection. The Core Pair version set stays at v1.1.0. Actual research content, authorship, rights, disclosure, and submission each require their own review. [RPT v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [Bilingual quickstart](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md).
+RPT has its own release cycle. Real research content, authorship, rights, disclosure, and submission each require human review and authorization. [RPT v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [Bilingual quickstart](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md).
 
 ## Start with a repository
 
@@ -62,6 +64,7 @@ Use the release ZIP and checksum to initialize a clean collection. The Core Pair
 | --- | --- |
 | Keep reviewed terminology, sources, and methods reusable across projects | [Create a Research Vault from the template](https://github.com/JerrySkywalker/research-vault-template/generate). Set the repository identity and visibility, then follow the [Vault specialization guide](https://github.com/JerrySkywalker/research-vault-template/blob/v1.1.0/docs/SPECIALIZATION.md). |
 | Maintain one project's questions, runs, evidence, and decisions | [Create a Research Design Lab from the template](https://github.com/JerrySkywalker/research-design-lab-template/generate). Follow the [Lab specialization guide](https://github.com/JerrySkywalker/research-design-lab-template/blob/v1.1.0/docs/SPECIALIZATION.md) and record the exact generation release. |
+| Start an independent collection of papers and a thesis | Use the [RPT v0.1.0 source ZIP](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/research-publication-template-v0.1.0.zip) and [SHA-256 checksums](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/SHA256SUMS). Follow the [bilingual quickstart](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md) to verify the ZIP and source commit, initialize a fresh Git repository, and record its origin. |
 | Review a template update for an existing repository | Start from the recorded reconciliation point. Compare that exact template release, the target release, and the current instance. Preserve project state and record the reviewed dispositions before advancing reconciliation. [Vault upgrades](https://github.com/JerrySkywalker/research-vault-template/blob/v1.1.0/docs/UPGRADE.md) · [Lab upgrades](https://github.com/JerrySkywalker/research-design-lab-template/blob/v1.1.0/docs/UPGRADE.md). |
 
 ## How research moves through the Lab
@@ -98,7 +101,7 @@ Start with the public [odd-sum Blueprint](https://github.com/JerrySkywalker/rese
 
 ## Maturity
 
-The stable Research Template Pair is `v1.1.0`. The [Vault release](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) adds mathematical notes and exact proof references. The [Design Lab release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) adds an optional Lean/Mathlib profile with a synthetic proof, statement lock and axiom audit. Ordinary Lab and Vault work still uses the existing Git and Markdown workflow. Human review governs evidence and scientific decisions.
+The stable Research Template Pair is `v1.1.0`. The [Vault release](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) adds mathematical notes and exact proof references. The [Design Lab release](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) adds an optional Lean/Mathlib profile with a synthetic proof, statement lock and axiom audit. Ordinary Lab and Vault work still uses the existing Git and Markdown workflow. Human review governs evidence and scientific decisions. The optional [Research Publication Template v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) is versioned independently.
 
 ## Documentation
 

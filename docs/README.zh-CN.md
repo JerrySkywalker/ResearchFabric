@@ -4,6 +4,8 @@
 
 [从仓库开始](../README.zh-CN.md#从仓库开始) · [可选形式化数学](../README.zh-CN.md#可选形式化数学) · [可选出版物模板](../README.zh-CN.md#可选出版物模板)
 
+[RPT v0.1.0 发行](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [源码 ZIP](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/research-publication-template-v0.1.0.zip) · [SHA-256 校验和](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/SHA256SUMS) · [中英出版物采用指南](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)
+
 ## 架构
 
 - [概览](architecture/overview.zh-CN.md)
@@ -21,5 +23,5 @@
 - [供应商与机器独立性](philosophy/provider-machine-independence.zh-CN.md)
 - [非目标](philosophy/non-goals.zh-CN.md)
 
-机器可读边界见[组件清单](../components/manifest.yaml)，版本组合方式见[版本集示例](../compatibility/release-set.example.yaml)。
+机器可读边界见[组件清单](../components/manifest.yaml)，核心模板对的版本组合见[版本集示例](../compatibility/release-set.example.yaml)。RPT 独立发行。
 
