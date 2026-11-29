@@ -13,9 +13,15 @@ Research Vault Template <--- reviewed promotion ---> Research Design Lab Templat
 cross-project knowledge                              project execution and evidence
                               |
                humans authorize; agents assist
+                              |
+                   approved publication handoff
+                              |
+        optional Research Publication Template collection
 ```
 
-The public portal describes this relationship but does not sit in the execution path. Vault and Design Lab remain independent repositories with lockstep milestone versions. Exchange is explicit: a project can use reviewed knowledge and methods from the Vault; a reviewed project insight can be promoted back without copying its raw execution state.
+The portal provides public documentation and navigation. Vault and Design Lab are independent repositories with lockstep releases. A project can use reviewed Vault knowledge and methods. A reviewed project insight can be promoted back through explicit references.
+
+The optional Research Publication Template organizes papers and theses in a separate collection with its own release cycle. A collection can cite reviewed Lab evidence at an exact version, with stated access and reproduction limits. People authorize the material transferred into the collection and any later disclosure or submission. [RPT v0.1.0 adoption guide](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)
 
 The architecture uses Git for compact, reviewable state. Heavy outputs, bibliographic databases, managed attachments, and native tool stores remain external and are referenced through stable identities and provenance.
 

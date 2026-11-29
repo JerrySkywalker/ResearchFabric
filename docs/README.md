@@ -4,6 +4,8 @@
 
 [Start with a repository](../README.md#start-with-a-repository) · [Optional formal mathematics](../README.md#optional-formal-mathematics) · [Optional publication template](../README.md#optional-publication-template)
 
+[RPT v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [Source ZIP](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/research-publication-template-v0.1.0.zip) · [SHA-256 checksums](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/SHA256SUMS) · [Bilingual publication quickstart](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)
+
 ## Architecture
 
 - [Overview](architecture/overview.md)
@@ -21,5 +23,5 @@
 - [Provider and machine independence](philosophy/provider-machine-independence.md)
 - [Non-goals](philosophy/non-goals.md)
 
-See the [component manifest](../components/manifest.yaml) for machine-readable boundaries and the [release-set example](../compatibility/release-set.example.yaml) for version composition.
+See the [component manifest](../components/manifest.yaml) for machine-readable boundaries and the [release-set example](../compatibility/release-set.example.yaml) for the Core Pair's version composition. RPT has an independent release.
 
