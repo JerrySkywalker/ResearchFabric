@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/JerrySkywalker/ResearchFabric/actions/workflows/docs.yml"><img src="https://github.com/JerrySkywalker/ResearchFabric/actions/workflows/docs.yml/badge.svg" alt="文档检查" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-405f75.svg" alt="MIT 许可证" /></a>
-  <a href="components/manifest.yaml"><img src="https://img.shields.io/badge/public%20components-2-2d8075.svg" alt="两个公共组件" /></a>
+  <a href="components/manifest.yaml"><img src="https://img.shields.io/badge/core%20templates-2-2d8075.svg" alt="两项核心模板" /></a>
 </p>
 
 <p align="center"><a href="MANIFESTO.zh-CN.md">宣言</a> · <a href="docs/architecture/overview.zh-CN.md">架构</a> · <a href="#模板对">组件</a> · <a href="docs/philosophy/README.zh-CN.md">理念</a> · <a href="CONTRIBUTING.zh-CN.md">贡献</a></p>
@@ -49,6 +49,12 @@ flowchart LR
 | RDLT — Research Design Lab Template | 可执行项目研究状态：假设、实验、证据与决策。 | [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) |
 
 ResearchFabric 是公共入口，不是第三个组件。两个组件通过显式交接和兼容版本协作，而不是复制源码、使用子模块或依赖运行时父仓库。
+
+## 可选出版物模板
+
+研究出版物模板（RPT）提供独立仓库，用于管理多篇论文和学位论文。每件出版物有独立版本、主张和依赖。稳定版支持数学 LaTeX、可选的固定 Lean/Mathlib 与受限计算，以及面向自编合成示例的选择性本地归档。Vault 继续管理共享知识，Design Lab 继续管理项目科研与证据。
+
+使用发行源码 ZIP 和校验和初始化干净的出版物合集。Core Pair 版本集仍为 v1.1.0。真实科研内容、作者、权利、披露和投稿各有独立审查要求。[RPT v0.1.0 发行](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [中英采用指南](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)。
 
 ## 从仓库开始
 

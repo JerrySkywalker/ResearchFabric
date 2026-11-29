@@ -2,7 +2,7 @@
 
 [Stable compatibility set](../compatibility/release-set.example.yaml) · [v1.0.0 history](../compatibility/release-set.v1.0.0.yaml)
 
-[Start with a repository](../README.md#start-with-a-repository) · [Optional formal mathematics](../README.md#optional-formal-mathematics)
+[Start with a repository](../README.md#start-with-a-repository) · [Optional formal mathematics](../README.md#optional-formal-mathematics) · [Optional publication template](../README.md#optional-publication-template)
 
 ## Architecture
 
