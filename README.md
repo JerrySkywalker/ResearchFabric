@@ -12,13 +12,22 @@
   <a href="components/manifest.yaml"><img src="https://img.shields.io/badge/core%20templates-2-2d8075.svg" alt="Two core templates" /></a>
 </p>
 
-<p align="center"><a href="MANIFESTO.md">Manifesto</a> · <a href="docs/architecture/overview.md">Architecture</a> · <a href="#the-template-pair">Components</a> · <a href="docs/philosophy/README.md">Philosophy</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
+<p align="center"><a href="MANIFESTO.md">Manifesto</a> · <a href="docs/architecture/overview.md">Architecture</a> · <a href="#repository-design">Repository design</a> · <a href="docs/philosophy/README.md">Philosophy</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
 
 ![ResearchFabric weaves knowledge and evidence into durable research continuity while preserving distinct authorities.](docs/assets/brand/research-fabric-banner.svg)
 
 > Research state should outlive a chat, an agent, a provider, a workstation, and the assumptions of a single session.
 
-[Choose a template and get started](#start-with-a-repository). The [Core Pair v1.1.0](compatibility/release-set.example.yaml) covers knowledge and executable research. The independent [Research Publication Template v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) is optional for preparing papers and a thesis.
+## Repository design
+
+| Public repository | Role | What it maintains | Stable reference |
+| --- | --- | --- | --- |
+| [ResearchFabric](https://github.com/JerrySkywalker/ResearchFabric) | Project portal | Public architecture, documentation and compatibility guidance | [Compatibility set](compatibility/release-set.example.yaml) |
+| [research-vault-template](https://github.com/JerrySkywalker/research-vault-template) | Core · RVT | Starter structure for reviewed literature, terminology and methods shared across projects | [v1.1.0](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) |
+| [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) | Core · RDLT | Starter structure for project hypotheses, experiments, evidence and Owner decisions | [v1.1.0](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) |
+| [research-publication-template-public](https://github.com/JerrySkywalker/research-publication-template-public) | Optional · RPT | Starter structure for independently versioned manuscripts and their evidence references | [v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) |
+
+**Templates and instances.** Each Vault, Design Lab or publication collection created from a template has its own Git history, access policy and upgrade decisions. A Lab owns its project evidence and decisions. Reviewed reusable findings can enter a Vault. A separate publication collection can use reviewed evidence references. Development coordination records roadmap and release decisions separately. [Repository model](docs/architecture/repository-model.md) · [Choose and adopt a template](#start-with-a-repository).
 
 ## Why ResearchFabric?
 
@@ -30,14 +39,14 @@ It treats AI agents as replaceable research assistance and execution substrates.
 
 ```mermaid
 flowchart LR
-  S[Sources and bibliography] --> V[Research Vault Template<br/>cross-project semantic knowledge]
+  S[Sources and bibliography] --> V[Research Vault instance<br/>cross-project semantic knowledge]
   V --> P[Project portals and reusable methods]
-  Q[Questions and hypotheses] --> L[Research Design Lab Template<br/>executable project research state]
+  Q[Questions and hypotheses] --> L[Research Design Lab instance<br/>executable project research state]
   L --> E[Experiments, evidence, decisions]
   E -->|reviewed reusable knowledge| V
   V -->|context and methods| L
   H[Human scientific authority] --> L
-  E -->|reviewed evidence references| R[Optional Research Publication Template<br/>independent publication collection]
+  E -->|reviewed evidence references| R[Optional publication collection<br/>independent manuscript repository]
   H -->|author, rights, disclosure decisions| R
   A[Replaceable agents and tools] --> V
   A --> L
@@ -47,12 +56,7 @@ Knowledge and evidence are connected, not interchangeable. The Vault captures re
 
 ## The Template Pair
 
-| Component | Responsibility | Repository |
-| --- | --- | --- |
-| RVT — Research Vault Template | Obsidian-compatible, cross-project semantic knowledge and promotion workflows. | [research-vault-template](https://github.com/JerrySkywalker/research-vault-template) |
-| RDLT — Research Design Lab Template | Executable project research state: hypotheses, experiments, evidence, and decisions. | [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) |
-
-ResearchFabric provides public documentation and navigation. The two core templates release together and exchange references through explicit handoffs. They remain independent repositories.
+The [component manifest](components/manifest.yaml) defines RVT and RDLT as the two core components. They release together under the [Core Pair compatibility set](compatibility/release-set.example.yaml) and can be adopted independently. The optional publication template has its own release cycle.
 
 ## Optional publication template
 

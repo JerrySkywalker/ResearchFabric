@@ -12,13 +12,22 @@
   <a href="components/manifest.yaml"><img src="https://img.shields.io/badge/core%20templates-2-2d8075.svg" alt="两项核心模板" /></a>
 </p>
 
-<p align="center"><a href="MANIFESTO.zh-CN.md">宣言</a> · <a href="docs/architecture/overview.zh-CN.md">架构</a> · <a href="#模板对">组件</a> · <a href="docs/philosophy/README.zh-CN.md">理念</a> · <a href="CONTRIBUTING.zh-CN.md">贡献</a></p>
+<p align="center"><a href="MANIFESTO.zh-CN.md">宣言</a> · <a href="docs/architecture/overview.zh-CN.md">架构</a> · <a href="#仓库设计">仓库设计</a> · <a href="docs/philosophy/README.zh-CN.md">理念</a> · <a href="CONTRIBUTING.zh-CN.md">贡献</a></p>
 
 ![ResearchFabric 在保持不同权威边界的同时，将知识与证据编织为持久研究连续性。](docs/assets/brand/research-fabric-banner.zh-CN.svg)
 
 > 研究状态应当跨越聊天、智能体、供应商、工作站以及单次会话的假设而持续存在。
 
-[选择模板并开始使用](#从仓库开始)。[核心模板对 v1.1.0](compatibility/release-set.example.yaml)分别承载知识和可执行科研。独立的[研究出版物模板 v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0)可选用于整理论文与学位论文。
+## 仓库设计
+
+| 公开仓库 | 角色 | 管理什么 | 稳定版本与入口 |
+| --- | --- | --- | --- |
+| [ResearchFabric](https://github.com/JerrySkywalker/ResearchFabric) | 项目门户 | 公开架构、文档和兼容性指引 | [兼容版本集](compatibility/release-set.example.yaml) |
+| [research-vault-template](https://github.com/JerrySkywalker/research-vault-template) | 核心 · RVT | 为跨项目文献、术语与方法提供结构和审查流程 | [v1.1.0](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0) |
+| [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) | 核心 · RDLT | 为项目假设、实验、证据和 Owner 决策提供结构和工作流 | [v1.1.0](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0) |
+| [research-publication-template-public](https://github.com/JerrySkywalker/research-publication-template-public) | 可选 · RPT | 为按篇管理稿件版本和证据引用提供模板 | [v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) |
+
+**模板与实例。** 从模板建立的 Vault、Design Lab 和出版物合集各自管理 Git 历史、访问权限和升级决策。Lab 保存项目证据与决策。跨项目可复用的成果经审查后进入 Vault，独立的出版物合集使用经审查的证据引用。开发协调另行记录路线图和发行决定。[仓库模型](docs/architecture/repository-model.zh-CN.md) · [选择并采用模板](#从仓库开始)。
 
 ## 为什么需要 ResearchFabric？
 
@@ -30,14 +39,14 @@ AI 智能体被视为可替换的研究协助与执行载体。它们可以检�
 
 ```mermaid
 flowchart LR
-  S[来源与参考文献] --> V[研究知识库模板<br/>跨项目语义知识]
+  S[来源与参考文献] --> V[研究知识库实例<br/>跨项目语义知识]
   V --> P[项目门户与可复用方法]
-  Q[问题与假设] --> L[研究设计实验室模板<br/>可执行项目研究状态]
+  Q[问题与假设] --> L[研究设计实验室实例<br/>可执行项目研究状态]
   L --> E[实验、证据与决策]
   E -->|经审查的可复用知识| V
   V -->|上下文与方法| L
   H[人的科学权威] --> L
-  E -->|经审查的证据引用| R[可选研究出版物模板<br/>独立出版物合集]
+  E -->|经审查的证据引用| R[可选出版物合集<br/>独立稿件仓库]
   H -->|署名、权利与披露决策| R
   A[可替换智能体与工具] --> V
   A --> L
@@ -47,12 +56,7 @@ flowchart LR
 
 ## 模板对
 
-| 组件 | 职责 | 仓库 |
-| --- | --- | --- |
-| RVT — Research Vault Template | 兼容 Obsidian 的跨项目语义知识与知识晋升工作流。 | [research-vault-template](https://github.com/JerrySkywalker/research-vault-template) |
-| RDLT — Research Design Lab Template | 可执行项目研究状态：假设、实验、证据与决策。 | [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) |
-
-ResearchFabric 提供公共文档与导航。两个核心模板同步发行，通过显式交接交换引用，各自拥有独立仓库。
+[组件清单](components/manifest.yaml)将 RVT 和 RDLT 列为两个核心组件。它们按[核心模板对兼容版本集](compatibility/release-set.example.yaml)同步发行，可独立采用。可选出版物模板单独发行。
 
 ## 可选出版物模板
 
