@@ -15,7 +15,7 @@ ResearchFabric (public portal; non-component)
 
 RVT owns cross-project semantic knowledge, literature understanding, reusable methods, terminology, maps, and project portals. RDLT owns a project's hypotheses, methods, experiments, run evidence, failures, verification, and explicitly adopted decisions.
 
-RPT manages per-publication versions, manuscripts, evidence references, and authorized outputs. Its [v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) has a separate Git history and release schedule. The [component manifest](../../components/manifest.yaml) and [compatibility set](../../compatibility/release-set.example.yaml) describe the two core templates.
+RPT manages per-publication versions, manuscripts, evidence references, and authorized outputs. The RPT template has its own Git history and release cycle. Its current stable release is [v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0). The [component manifest](../../components/manifest.yaml) and [compatibility set](../../compatibility/release-set.example.yaml) describe the two core templates.
 
 ResearchFabric owns public explanation and navigation. A separate private coordination repository may preserve development decisions and receipts. The portal, templates, and repositories generated from them each have their own source and lifecycle.
 

@@ -21,7 +21,7 @@ cross-project knowledge                              project execution and evide
 
 The portal provides public documentation and navigation. Vault and Design Lab are independent repositories with lockstep releases. A project can use reviewed Vault knowledge and methods. A reviewed project insight can be promoted back through explicit references.
 
-The optional Research Publication Template organizes papers and theses in a separate collection with its own release cycle. A collection can cite reviewed Lab evidence at an exact version, with stated access and reproduction limits. People authorize the material transferred into the collection and any later disclosure or submission. [RPT v0.1.0 adoption guide](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)
+The optional Research Publication Template has an independent release cycle and provides a separate collection for papers and theses. A collection can cite reviewed Lab evidence at an exact version, with stated access and reproduction limits. People authorize the material transferred into the collection and any later disclosure or submission. [RPT v0.1.0 adoption guide](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)
 
 The architecture uses Git for compact, reviewable state. Heavy outputs, bibliographic databases, managed attachments, and native tool stores remain external and are referenced through stable identities and provenance.
 
