@@ -18,6 +18,8 @@
 
 > 研究状态应当跨越聊天、智能体、供应商、工作站以及单次会话的假设而持续存在。
 
+[选择模板并开始使用](#从仓库开始)。[核心模板对 v1.1.0](compatibility/release-set.example.yaml)分别承载知识和可执行科研。独立的[研究出版物模板 v0.1.0](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0)可选用于整理论文与学位论文。
+
 ## 为什么需要 ResearchFabric？
 
 AI 辅助科研需要一个持久承载问题、证据、知识、术语和显式决策的地方。对话可以帮助生成这些状态，但对话本身不是规范研究状态。ResearchFabric 是一种有明确立场、保持最小基础设施的 AI4S／智能体原生科研方法：使用 Markdown 与结构化元数据、Git 审查、直接调用原生工具，并明确区分证据与权威。
@@ -102,6 +104,8 @@ flowchart LR
 ## 成熟度
 
 Research Template Pair 当前稳定版本为 `v1.1.0`。[Vault 版本](https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.1.0)加入数学笔记和精确的证明引用。[Design Lab 版本](https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.1.0)提供可选的 Lean/Mathlib 配置，包含合成证明、命题锁定和公理审计。两套模板的普通工作流继续使用原有的 Git 和 Markdown。证据的准入与科学决策仍由人负责。可选的[研究出版物模板 v0.1.0 发行](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0)独立管理版本。
+
+维护按已发现的缺陷、兼容性要求和有记录的用户需求开展。已验收快照以各版本发行链接为准。
 
 ## 文档
 
