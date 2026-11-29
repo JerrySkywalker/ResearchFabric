@@ -9,7 +9,7 @@
 <p align="center">
   <a href="https://github.com/JerrySkywalker/ResearchFabric/actions/workflows/docs.yml"><img src="https://github.com/JerrySkywalker/ResearchFabric/actions/workflows/docs.yml/badge.svg" alt="Documentation checks" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-405f75.svg" alt="MIT License" /></a>
-  <a href="components/manifest.yaml"><img src="https://img.shields.io/badge/public%20components-2-2d8075.svg" alt="Two public components" /></a>
+  <a href="components/manifest.yaml"><img src="https://img.shields.io/badge/core%20templates-2-2d8075.svg" alt="Two core templates" /></a>
 </p>
 
 <p align="center"><a href="MANIFESTO.md">Manifesto</a> · <a href="docs/architecture/overview.md">Architecture</a> · <a href="#the-template-pair">Components</a> · <a href="docs/philosophy/README.md">Philosophy</a> · <a href="CONTRIBUTING.md">Contributing</a></p>
@@ -49,6 +49,12 @@ Knowledge and evidence are connected, not interchangeable. The Vault captures re
 | RDLT — Research Design Lab Template | Executable project research state: hypotheses, experiments, evidence, and decisions. | [research-design-lab-template](https://github.com/JerrySkywalker/research-design-lab-template) |
 
 ResearchFabric is the public front door, not a third component. The components compose through explicit handoffs and compatible versions—not source copying, submodules, or a runtime parent.
+
+## Optional publication template
+
+The Research Publication Template (RPT) provides an independent repository for a collection of papers and a thesis. Publications have their own versions, claims, and dependencies. The stable template supports mathematical LaTeX, optional pinned Lean/Mathlib and bounded computation, and selective local archives for authored synthetic examples. The Vault continues to own shared knowledge and the Design Lab continues to own project research and evidence.
+
+Use the release ZIP and checksum to initialize a clean collection. The Core Pair version set stays at v1.1.0. Actual research content, authorship, rights, disclosure, and submission each require their own review. [RPT v0.1.0 release](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [Bilingual quickstart](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md).
 
 ## Start with a repository
 
