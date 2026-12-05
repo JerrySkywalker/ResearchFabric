@@ -16,4 +16,3 @@ Each repository has one durable role.
 A publication collection can cite a specific source revision, evidence record or declaration with its access limits. The originating Lab retains its project evidence and scientific decisions. Keep private authoring and any authorized public snapshot in separate Git histories. People confirm authorship, rights and disclosure before sharing or submitting any material.
 
 Template upgrades are deliberate instance decisions. Repositories exchange checked references and approved artifacts through explicit handoffs. Git records provenance and review history. Scientific validity depends on methods, evidence and human review.
-

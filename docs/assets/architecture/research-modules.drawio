@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="research-modules" name="Research workflow / 科研工作流">
+    <mxGraphModel grid="1" page="1" pageWidth="1040" pageHeight="440" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="source" value="&lt;b&gt;Fixed sources and hypotheses&lt;/b&gt;&lt;br/&gt;精确来源与假设" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#f4f7f9;strokeColor=#657d8d;fontColor=#243744;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="45" width="208" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="problem" value="&lt;b&gt;Problem and obligations&lt;/b&gt;&lt;br/&gt;科研问题与义务" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e8f1fb;strokeColor=#315978;fontColor=#18344d;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="275" y="45" width="205" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="native" value="&lt;b&gt;Native proof, model or run&lt;/b&gt;&lt;br/&gt;原生证明、模型或运行" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e8f1fb;strokeColor=#315978;fontColor=#18344d;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="531" y="45" width="215" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="bytes" value="&lt;b&gt;Original results and assets&lt;/b&gt;&lt;br/&gt;原始结果与资产" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e8f1fb;strokeColor=#315978;fontColor=#18344d;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="796" y="45" width="213" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="memory" value="&lt;b&gt;Scoped context and memory&lt;/b&gt;&lt;br/&gt;有范围的上下文与记忆" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#f1edf8;strokeColor=#735895;fontColor=#392854;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="20" y="227" width="208" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="review" value="&lt;b&gt;Human review and decisions&lt;/b&gt;&lt;br/&gt;人工审查与决策" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#f9f0de;strokeColor=#9b7340;fontColor=#563b1d;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="275" y="227" width="205" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="verified" value="&lt;b&gt;Scoped evidence checks&lt;/b&gt;&lt;br/&gt;有范围的证据核验" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e4f3ed;strokeColor=#35765e;fontColor=#163e31;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="531" y="227" width="215" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="figure" value="&lt;b&gt;Derived scientific figures&lt;/b&gt;&lt;br/&gt;派生科研图件" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e4f3ed;strokeColor=#35765e;fontColor=#163e31;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="796" y="227" width="213" height="69" as="geometry" />
+        </mxCell>
+        <mxCell id="source-to-problem" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="source" target="problem" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="problem-to-native" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="problem" target="native" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="native-to-bytes" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="native" target="bytes" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="bytes-to-verified" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="bytes" target="verified" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="verified-to-review" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="verified" target="review" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="verified-to-figure" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="verified" target="figure" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="review-to-memory" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="review" target="memory" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
