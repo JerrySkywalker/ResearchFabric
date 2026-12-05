@@ -1,10 +1,12 @@
 # 文档
 
-[当前稳定兼容版本集](../compatibility/release-set.example.yaml) · [v1.0.0 历史兼容版本集](../compatibility/release-set.v1.0.0.yaml)
+[当前稳定兼容版本集](../compatibility/release-set.example.yaml) · [v1.1.0 历史兼容版本集](../compatibility/release-set.v1.1.0.yaml) · [v1.0.0 历史兼容版本集](../compatibility/release-set.v1.0.0.yaml)
 
 [从仓库开始](../README.zh-CN.md#从仓库开始) · [可选形式化数学](../README.zh-CN.md#可选形式化数学) · [可选出版物模板](../README.zh-CN.md#可选出版物模板)
 
-[RPT v0.1.0 发行](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.0) · [源码 ZIP](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/research-publication-template-v0.1.0.zip) · [SHA-256 校验和](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.0/SHA256SUMS) · [中英出版物采用指南](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.0/docs/ADOPTION-QUICKSTART.md)
+[RPT v0.1.1 发行](https://github.com/JerrySkywalker/research-publication-template-public/releases/tag/v0.1.1) · [源码 ZIP](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.1/research-publication-template-v0.1.1.zip) · [SHA-256 校验和](https://github.com/JerrySkywalker/research-publication-template-public/releases/download/v0.1.1/SHA256SUMS) · [中英出版物采用指南](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.1/docs/ADOPTION-QUICKSTART.md)
+
+[可选工具与 Agent 技能](optional-research-tools.zh-CN.md)
 
 ## 架构
 
@@ -24,4 +26,3 @@
 - [非目标](philosophy/non-goals.zh-CN.md)
 
 机器可读边界见[组件清单](../components/manifest.yaml)，核心模板对的版本组合见[版本集示例](../compatibility/release-set.example.yaml)。RPT 独立发行。
-

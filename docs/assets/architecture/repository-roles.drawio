@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile compressed="false">
+  <diagram id="repository-roles" name="Repository roles / 仓库角色">
+    <mxGraphModel grid="1" page="1" pageWidth="1040" pageHeight="440" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="portal" value="&lt;b&gt;Public ResearchFabric portal&lt;/b&gt;&lt;br/&gt;ResearchFabric 公开门户" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e8f1fb;strokeColor=#315978;fontColor=#18344d;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="395" y="19" width="250" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="vault" value="&lt;b&gt;Research Vault&lt;/b&gt;&lt;br/&gt;共享知识与术语" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e4f3ed;strokeColor=#35765e;fontColor=#163e31;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="21" y="193" width="245" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lab" value="&lt;b&gt;Research Design Lab&lt;/b&gt;&lt;br/&gt;可执行研究与证据" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#e4f3ed;strokeColor=#35765e;fontColor=#163e31;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="395" y="193" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="publication" value="&lt;b&gt;Publication collection&lt;/b&gt;&lt;br/&gt;独立出版物合集" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#f1edf8;strokeColor=#735895;fontColor=#392854;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="776" y="193" width="245" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="native" value="&lt;b&gt;Optional native and agent tools&lt;/b&gt;&lt;br/&gt;可选原生工具与 Agent 工作流" style="rounded=1;arcSize=12;whiteSpace=wrap;html=1;align=center;verticalAlign=middle;fillColor=#f4f7f9;strokeColor=#657d8d;fontColor=#243744;fontSize=14;strokeWidth=1.5;fontFamily=Arial;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="395" y="336" width="250" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="portal-to-vault" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="portal" target="vault" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="portal-to-lab" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="portal" target="lab" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="portal-to-publication" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="portal" target="publication" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-to-vault" value="Reviewed knowledge / 经审查知识" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="lab" target="vault" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lab-to-publication" value="Evidence citation / 证据引用" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="lab" target="publication" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="native-to-lab" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#4b6070;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=12;fontColor=#283842;labelBackgroundColor=#ffffff;" edge="1" source="native" target="lab" parent="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
