@@ -19,7 +19,9 @@ cross-project knowledge                              project execution and evide
         optional Research Publication Template collection
 ```
 
-The portal provides public documentation and navigation. Vault and Design Lab are independent repositories with lockstep releases. A project can use reviewed Vault knowledge and methods. A reviewed project insight can be promoted back through explicit references.
+The portal provides public documentation and navigation. Vault and Design Lab are independent repositories and can ship coordinated or independent releases. A project can use reviewed Vault knowledge and methods. A reviewed project insight can be promoted back through explicit references.
+
+A Lab can adopt [hierarchical research knowledge](../../README.md#optional-hierarchical-research-knowledge) for scoped memory, baselines and lineage. Approved sources and durable archives support recovery without short-lived branches. The Lab retains authority for its original project evidence.
 
 The optional Research Publication Template has an independent release cycle and provides a separate collection for papers and theses. A collection can cite reviewed Lab evidence at an exact version, with stated access and reproduction limits. People authorize the material transferred into the collection and any later disclosure or submission. [RPT v0.1.1 adoption guide](https://github.com/JerrySkywalker/research-publication-template-public/blob/v0.1.1/docs/ADOPTION-QUICKSTART.md)
 

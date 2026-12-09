@@ -1,0 +1,16 @@
+# Historical coordinated v1.2.0 pair.
+schema_version: research-fabric-release-set.v1-example
+status: released_stable_example
+pair_version: v1.2.0
+components:
+  - id: RVT
+    repository: https://github.com/JerrySkywalker/research-vault-template
+    version: v1.2.0
+    commit: df02fa4754f7b75950e3ab9737664d5fb99a0f82
+  - id: RDLT
+    repository: https://github.com/JerrySkywalker/research-design-lab-template
+    version: v1.2.0
+    commit: f1a208aa864e9200286f66210540203c0ef5ddfe
+notes:
+  portal_version_independent: true
+  v1_0_0_released: true

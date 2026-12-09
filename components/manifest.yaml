@@ -13,7 +13,7 @@ components:
   - id: RDLT
     name: Research Design Lab Template
     repository: https://github.com/JerrySkywalker/research-design-lab-template
-    responsibility: executable research project state, evidence, decisions, and optional formal mathematics
+    responsibility: executable research project state, evidence, decisions, optional formal mathematics, and optional hierarchical research knowledge
     visibility: public
 constraints:
   portal_is_component: false

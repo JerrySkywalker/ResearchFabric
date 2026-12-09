@@ -6,9 +6,9 @@ ResearchFabric documents two core templates and one optional publication templat
 
 ```text
 ResearchFabric (public portal; non-component)
-├── Core Pair v1.2.0
-│   ├── RVT: Research Vault Template
-│   └── RDLT: Research Design Lab Template
+├── Core templates (current compatible versions)
+│   ├── RVT v1.2.0: Research Vault Template
+│   └── RDLT v1.3.0: Research Design Lab Template
 └── Optional, independently released
     └── RPT: Research Publication Template v0.1.1
 ```
