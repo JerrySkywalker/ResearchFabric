@@ -1,16 +1,20 @@
-# Example of the currently released stable pair; composition is logical, not filesystem nesting.
+# Current compatible core template releases. Each component has its own version.
 schema_version: research-fabric-release-set.v1-example
 status: released_stable_example
-pair_version: v1.2.0
+release_model: independent_component_versions
 components:
   - id: RVT
     repository: https://github.com/JerrySkywalker/research-vault-template
     version: v1.2.0
     commit: df02fa4754f7b75950e3ab9737664d5fb99a0f82
+    release: https://github.com/JerrySkywalker/research-vault-template/releases/tag/v1.2.0
   - id: RDLT
     repository: https://github.com/JerrySkywalker/research-design-lab-template
-    version: v1.2.0
-    commit: f1a208aa864e9200286f66210540203c0ef5ddfe
+    version: v1.3.0
+    commit: bcbc55b1e8e7c5f76f021b8b9d92d4a2c2e49d0b
+    release: https://github.com/JerrySkywalker/research-design-lab-template/releases/tag/v1.3.0
 notes:
   portal_version_independent: true
   v1_0_0_released: true
+  rdlt_hrk_optional: true
+  rdlt_single_layer_rf_memory_1_compatible: true
